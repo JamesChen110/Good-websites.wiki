@@ -1,0 +1,21 @@
+
+https://tableau.homeoffice.cn.wal-mart.com/#/projects/75/workbooks
+
+\\cnnts8005fs\Public\Finance\AY_Temp\VBA_RPA_Projects\FIN supportive.xlsx
+
+
+PCNNT10040A_SAPGLCN_SAPGLCN
+
+a25970928b474eefa4416f6d0e94a93c
+
+yuzhu.chen@walmart.com
+
+vba:
+https://docs.microsoft.com/zh-cn/office/vba/api/access.application.newcurrentdatabase
+
+uipath:
+https://docs.uipath.com/activities/docs/get-value
+
+
+github:
+https://github.com/JamesChen110/VBA-Basic
