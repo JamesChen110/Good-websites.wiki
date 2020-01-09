@@ -22,3 +22,7 @@ https://github.com/JamesChen110/VBA-Basic
 
 vba get sftp
 https://stackoverflow.com/questions/3754928/sftp-upload-with-vba
+
+
+vba 连接FTP
+http://club.excelhome.net/thread-698813-1-1.html
