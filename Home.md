@@ -19,3 +19,6 @@ https://docs.uipath.com/activities/docs/get-value
 
 github:
 https://github.com/JamesChen110/VBA-Basic
+
+vba get sftp
+https://stackoverflow.com/questions/3754928/sftp-upload-with-vba
