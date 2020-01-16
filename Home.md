@@ -16,6 +16,8 @@ https://docs.microsoft.com/zh-cn/office/vba/api/access.application.newcurrentdat
 uipath:
 https://docs.uipath.com/activities/docs/get-value
 
+https://my.wal-mart.com/:f:/r/personal/c0c04nc_cn_wal-mart_com/Documents/Uipath?csf=1&e=z2dqxN
+
 
 github:
 https://github.com/JamesChen110/VBA-Basic
