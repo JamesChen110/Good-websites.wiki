@@ -30,3 +30,6 @@ https://stackoverflow.com/questions/3754928/sftp-upload-with-vba
 
 vba 连接FTP
 http://club.excelhome.net/thread-698813-1-1.html
+
+
+dfsdf:https:"//my.wal-mart.com/:f:/r/personal/c0c04nc_cn_wal-mart_com/Documents/Uipath?csf=1&e=RTBBjI"
